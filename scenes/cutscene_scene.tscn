@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://cnimxepnjldpl" path="res://fonts/the_end_f5.png" id="5_nyl3o"]
 [ext_resource type="Texture2D" uid="uid://blufa8efftimi" path="res://fonts/the_end_text.png" id="7_5myk1"]
 [ext_resource type="AudioStream" uid="uid://cmq31khnqa45q" path="res://images/lv_0_20261114210813.mp3" id="8_u3bxo"]
+[ext_resource type="AudioStream" uid="uid://b4ssxe1bngeep" path="res://fonts/End Soundtrack - Rock Bottom.mp3" id="9_nyl3o"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_mqy3o"]
 animations = [{
@@ -36,17 +37,17 @@ animations = [{
 script = ExtResource("1_j3rar")
 
 [node name="AnimationPlayer" type="AnimatedSprite2D" parent="." unique_id=438637120]
-position = Vector2(579, 319)
-scale = Vector2(0.56, 0.6)
+position = Vector2(585.3, 324)
+scale = Vector2(0.5992708, 0.58703697)
 sprite_frames = SubResource("SpriteFrames_mqy3o")
 animation = &"ending"
 frame_progress = 0.49088064
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=684982991]
-offset_left = -213.99998
-offset_top = 0.9999981
-offset_right = 1706.0
-offset_bottom = 1081.0
+offset_left = -209.0
+offset_top = -17.0
+offset_right = 1711.0
+offset_bottom = 1063.0
 scale = Vector2(0.8124379, 0.59613276)
 texture = ExtResource("7_5myk1")
 
@@ -54,3 +55,9 @@ texture = ExtResource("7_5myk1")
 position = Vector2(579, 319)
 scale = Vector2(0.6, 0.6)
 stream = ExtResource("8_u3bxo")
+
+[node name="endsong2" type="AudioStreamPlayer2D" parent="." unique_id=1961989935]
+position = Vector2(580, 319)
+scale = Vector2(0.6, 0.6)
+stream = ExtResource("9_nyl3o")
+autoplay = true

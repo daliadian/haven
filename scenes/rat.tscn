@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ct34p833x64ui"]
+
+[ext_resource type="Texture2D" uid="uid://ceo3oqd03mbw2" path="res://images/rat.png" id="1_1l88y"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=20873239]
+scale = Vector2(19.76889, -12.218182)
+texture = ExtResource("1_1l88y")

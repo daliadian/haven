@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dtgg60prxafhk" path="res://images/rockbottom.png" id="4_s5g8n"]
 [ext_resource type="Texture2D" uid="uid://dx8q4p3wo2p0r" path="res://images/falllll.png" id="5_7yvfd"]
 [ext_resource type="Texture2D" uid="uid://w8thk7eu874v" path="res://images/exit_purple.png" id="7_dfy5j"]
+[ext_resource type="AudioStream" uid="uid://cxywp6c6eun2b" path="res://fonts/Main Menu soundtrack.mp3" id="8_85riq"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mqy3o"]
 shader = ExtResource("1_r3g3c")
@@ -74,6 +75,12 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_cxbd2")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_h1hyk")
 theme_override_styles/hover = SubResource("StyleBoxFlat_u3bxo")
 icon = ExtResource("7_dfy5j")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=964186805]
+stream = ExtResource("8_85riq")
+volume_db = -10.16
+autoplay = true
+parameters/looping = false
 
 [connection signal="pressed" from="CanvasLayer/PlayButton" to="." method="_on_play_pressed"]
 [connection signal="pressed" from="CanvasLayer/QuitButton" to="." method="_on_quit_pressed"]
